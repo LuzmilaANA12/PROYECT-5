@@ -1,2 +1,3 @@
 # PROYECT-5
 CONECTANDO CON DOCUMENTOS GOOGLE
+[[MANUAL-DE-REGISTRACION-ASISTENCIA-ANUAL](https://docs.google.com/document/d/1jq32g27Nn7z21-fRsqmD7xU7hoC8bY5OgbepWyUEb3o/edit?usp=sharing)]
